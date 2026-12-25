@@ -125,13 +125,13 @@ Người dùng có thể đánh dấu công việc đã hoàn thành. Giao diệ
 
 Sau khi xác nhận, công việc được xóa khỏi cơ sở dữ liệu và danh sách được cập nhật.
 
-<img src="images/images/xoa-thanh-cong.jpg" width="300">
+<img src="images/xoa-thanh-cong.jpg" width="300">
 
 ### 6.7. Tìm kiếm công việc
 
 Người dùng nhập từ khóa để tìm kiếm công việc theo tên.
 
-<img src="images/images/06-tim-kiem.jpg" width="300">
+<img src="images/06-tim-kiem.jpg" width="300">
 
 ### 6.8. Kiểm tra dữ liệu đầu vào
 
@@ -143,7 +143,7 @@ Người dùng nhập từ khóa để tìm kiếm công việc theo tên.
 
 Đóng hoàn toàn ứng dụng trên điện thoại, sau đó mở lại để kiểm tra các công việc đã lưu có còn tồn tại hay không.
 
- <img src="images08-luu-du-lieu-sqlite.jpg" width="300">
+ <img src="images/08-luu-du-lieu-sqlite.jpg" width="300">
 
 ## 8. Kết quả tự kiểm thử
 
