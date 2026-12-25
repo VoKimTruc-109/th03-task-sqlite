@@ -95,55 +95,55 @@ npx expo start --tunnel
 
 ### 6.1. Giao diện chính
 
-![Giao diện chính](images/01-giao-dien-chinh.jpg)
+<img src="images/01-giao-dien-chinh.jpg" width="300">
 
 ### 6.2. Thêm công việc
 
 Người dùng nhập tên công việc và nhấn nút Thêm để lưu vào SQLite.
 
-![Thêm công việc](images/02-them-cong-viec.jpg)
+<img src="images/02-them-cong-viec.jpg" width="300">
 
 ### 6.3. Chỉnh sửa công việc
 
 Người dùng chọn chức năng Sửa, thay đổi nội dung và lưu lại.
 
-![Sửa công việc](images/03-sua-cong-viec.jpg)
+<img src="images/03-sua-cong-viec.jpg" width="300">
 
 ### 6.4. Đánh dấu hoàn thành
 
 Người dùng có thể đánh dấu công việc đã hoàn thành. Giao diện thể hiện trạng thái tương ứng.
 
-![Hoàn thành công việc](images/04-hoan-thanh-cong-viec.jpg)
+<img src="images/04-hoan-thanh-cong-viec.jpg" width="300">
 
 ### 6.5. Xác nhận xóa công việc
 
 Ứng dụng hiển thị hộp thoại xác nhận trước khi xóa dữ liệu.
 
-![Xác nhận xóa công việc](images/05-xac-nhan-xoa-cong-viec.jpg)
+<img src="images/05-xac-nhan-xoa-cong-viec.jpg" width="300">
 
 ### 6.6. Xóa công việc thành công
 
 Sau khi xác nhận, công việc được xóa khỏi cơ sở dữ liệu và danh sách được cập nhật.
 
-![Xóa thành công](images/xoa-thanh-cong.jpg)
+<img src="images/images/xoa-thanh-cong.jpg" width="300">
 
 ### 6.7. Tìm kiếm công việc
 
 Người dùng nhập từ khóa để tìm kiếm công việc theo tên.
 
-![Tìm kiếm công việc](images/06-tim-kiem.jpg)
+<img src="images/images/06-tim-kiem.jpg" width="300">
 
 ### 6.8. Kiểm tra dữ liệu đầu vào
 
 Ứng dụng kiểm tra dữ liệu nhập, không cho phép thêm công việc có tiêu đề trống hoặc chỉ chứa khoảng trắng.
 
-![Kiểm tra dữ liệu](images/07-kiem-tra-du-lieu.jpg)
+<img src="images/07-kiem-tra-du-lieu.jpg" width="300">
 
 ### 6.9. Kiểm tra lưu dữ liệu SQLite
 
 Đóng hoàn toàn ứng dụng trên điện thoại, sau đó mở lại để kiểm tra các công việc đã lưu có còn tồn tại hay không.
 
-![Kiểm tra lưu dữ liệu SQLite](images/08-luu-du-lieu-sqlite.jpg)
+ <img src="images08-luu-du-lieu-sqlite.jpg" width="300">
 
 ## 8. Kết quả tự kiểm thử
 
